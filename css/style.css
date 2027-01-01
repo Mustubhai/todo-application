@@ -322,3 +322,12 @@ footer {
         padding-left: 29px;
     }
 }
+@media (max-width: 640px) {
+    .task-copy h3 {
+        font-size: 13px;
+    }
+
+    .task-actions button {
+        min-height: 32px;
+    }
+}
