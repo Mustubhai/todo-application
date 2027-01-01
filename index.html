@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="page">
+        <header class="page-header">
+            <div>
+                <p class="eyebrow">PERSONAL ORGANIZER</p>
+                <h1>My Daily Tasks</h1>
+                <p class="subtitle">A simple place to keep track of what needs to get done.</p>
+            </div>
+            <div class="date-note">MY TASK LIST</div>
+        </header>
+
+        <section class="panel add-panel">
+            <h2>Add a task</h2>
+            <form class="task-form">
+                <div class="field task-field">
+                    <label for="task-title">Task title</label>
+                    <input type="text" id="task-title" placeholder="What do you need to do?">
+                </div>
+                <div class="field">
+                    <label for="due-date">Due date</label>
+                    <input type="date" id="due-date">
+                </div>
+                <div class="field">
+                    <label for="priority">Priority</label>
+                    <select id="priority">
+                        <option>Low</option>
+                        <option selected>Medium</option>
+                        <option>High</option>
+                    </select>
+                </div>
+                <button class="add-button" type="button">Add Task</button>
+            </form>
+        </section>
+
+        <section class="tasks-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Tasks</h2>
+                    <p class="small-note">A few things on your list</p>
+                </div>
+                <nav class="filters" aria-label="Task filters">
+                    <button class="filter active" type="button">All</button>
+                    <button class="filter" type="button">Active</button>
+                    <button class="filter" type="button">Completed</button>
+                </nav>
+            </div>
+
+            <div class="panel task-list">
+                <article class="task-row">
+                    <div class="task-main">
+                        <input type="checkbox" aria-label="Complete HTML assignment">
+                        <div class="task-copy">
+                            <h3>Complete HTML assignment</h3>
+                            <p>Due: 05 Jan 2027</p>
+                        </div>
+                    </div>
+                    <div class="task-actions">
+                        <span class="priority high">High</span>
+                        <button type="button" class="edit-button">Edit</button>
+                        <button type="button" class="delete-button">Delete</button>
+                    </div>
+                </article>
+
+                <article class="task-row">
+                    <div class="task-main">
+                        <input type="checkbox" aria-label="Revise mathematics notes">
+                        <div class="task-copy">
+                            <h3>Revise mathematics notes</h3>
+                            <p>Due: 06 Jan 2027</p>
+                        </div>
+                    </div>
+                    <div class="task-actions">
+                        <span class="priority medium">Medium</span>
+                        <button type="button" class="edit-button">Edit</button>
+                        <button type="button" class="delete-button">Delete</button>
+                    </div>
+                </article>
+
+                <article class="task-row completed">
+                    <div class="task-main">
+                        <input type="checkbox" checked aria-label="Read computer science chapter">
+                        <div class="task-copy">
+                            <h3>Read computer science chapter</h3>
+                            <p>Due: 01 Jan 2027</p>
+                        </div>
+                    </div>
+                    <div class="task-actions">
+                        <span class="priority low">Low</span>
+                        <button type="button" class="edit-button">Edit</button>
+                        <button type="button" class="delete-button">Delete</button>
+                    </div>
+                </article>
+
+                <article class="task-row">
+                    <div class="task-main">
+                        <input type="checkbox" aria-label="Prepare class presentation">
+                        <div class="task-copy">
+                            <h3>Prepare class presentation</h3>
+                            <p>Due: 08 Jan 2027</p>
+                        </div>
+                    </div>
+                    <div class="task-actions">
+                        <span class="priority high">High</span>
+                        <button type="button" class="edit-button">Edit</button>
+                        <button type="button" class="delete-button">Delete</button>
+                    </div>
+                </article>
+
+                <article class="task-row completed">
+                    <div class="task-main">
+                        <input type="checkbox" checked aria-label="Organize study timetable">
+                        <div class="task-copy">
+                            <h3>Organize study timetable</h3>
+                            <p>Due: 31 Dec 2026</p>
+                        </div>
+                    </div>
+                    <div class="task-actions">
+                        <span class="priority medium">Medium</span>
+                        <button type="button" class="edit-button">Edit</button>
+                        <button type="button" class="delete-button">Delete</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <footer>My Daily Tasks · Keep it simple and stay on track.</footer>
+    </main>
+</body>
+</html>
